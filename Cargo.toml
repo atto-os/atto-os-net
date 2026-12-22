@@ -1,0 +1,8 @@
+[package]
+name = "attos-net"
+version = "0.1.0"
+edition = "2021"
+description = "Atto OS tenant net foundation: bounded per-tenant frame ring, MTU validation, Fletcher/CRC16 checksum"
+license = "Apache-2.0"
+
+[dependencies]
